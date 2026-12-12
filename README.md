@@ -1,0 +1,2 @@
+# Portfolio v3
+Extract the ZIP completely. Keep index.html, style.css, app.js and Sarvesh_Mahajan_Resume.pdf in the same folder. Open index.html or run `python3 -m http.server 8000` and visit http://localhost:8000. CSS and JS are source files, not separate pages. The résumé download uses a local PDF. Replace that PDF with your preferred revision using the same filename. GitHub and LinkedIn links require internet.
